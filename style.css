@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* navbar style start */
+header{
+    background-color: #dadada;
+    
+}
+.common-max-width{
+    width: 100%;
+    max-width:1200px;
+    margin: auto;
+}
+.navbar-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    
+
+}
+.logo{
+    
+}
+.menu-bar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    
+    
+}
+.menu-bar ul a{
+    text-decoration: none;
+    color: black;
+}
+.common-btn {
+    background-color:#2563EB ;
+    padding: 8px 20px;
+    color: white;
+    border-radius: 8px;
+    border: none;
+}
+/* navbar style end */
+
+
+
+/* hero section style start */
+.hero-section{
+    background-image: url('B14-A01-DevConf-2026/assets/banner.jpg');
+    height: 786px;
+    background-repeat: no-repeat;
+    background-position: center center ;
+    background-size: 100% 100%;
+    
+}
+.hero-content {
+    position: relative;
+    top: 200px;
+    color: white;
+    text-align: center;
+}
+.hero-content h1{
+    position: relative;
+    top: -60px;
+    font-size: 80px;
+}
+.hero-content p{
+    position: relative;
+    top: -50px;
+    font-size: 20px;
+    max-width: 620px;
+    margin: auto;
+    line-height: 1.2;
+    font-weight: 400;
+    
+
+    
+    
+}
+.hero-button{
+    padding: 18px 50px;
+    font-weight: bold;
+    position: relative;
+    top: 300px;
+}
+/* hero section style end */
+
+
+/* Meet the Speakers style start */
+
+/* Meet the Speakers style end */
+
