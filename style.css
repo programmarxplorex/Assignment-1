@@ -316,3 +316,31 @@ header{
 }
 /* CTA Section style end */
 
+
+
+/* Footer style start */
+footer{
+    background-color:#0D1B2A ;
+    height: 145px;
+}
+.footer-parent{
+    max-width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 65px 40px;
+}
+.footer-parent p{
+    color: #6E767F;
+}
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+.footer-links a{
+    color: #6E767F;
+    text-decoration: none;
+}
+/* Footer style end */
+
